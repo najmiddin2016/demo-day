@@ -1,0 +1,82 @@
+.main {
+  flex: 1;
+  background: #121214;
+  color: #fff;
+  padding: 24px;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section h2 {
+  font-size: 22px;
+  margin: 0 0 8px 0;
+}
+
+
+
+.section p {
+  color: #a1a1aa;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 12px 0;
+}
+
+.section button {
+  background: #22c55e;
+  color: #fff;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card, .clientCard {
+  width: calc(25% - 9px);
+  background: #1a1a1d;
+  border: 1px solid #27272a;
+  border-radius: 8px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-sizing: border-box;
+}
+
+.clientCard {
+  font-size: 16px;
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+.serviceCard {
+  width: calc(50% - 6px);
+  background: #1a1a1d;
+  border: 1px solid #27272a;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 24px;
+  box-sizing: border-box;
+}
+
+.serviceCard h3 {
+  font-size: 15px;
+  margin: 0 0 4px 0;
+}
+
+.serviceCard p {
+  font-size: 12px;
+  margin: 0;
+}
